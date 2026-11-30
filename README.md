@@ -21,8 +21,8 @@ Kora Starter covers the 2025 extract. Projects 2–4 share a separate four-year 
 
 #### [Kora - 2025 only](project%20packs/Kora/Kora%20-%202025%20only/)
 
-- [Edit the Kora 2025 Project Guide](project%20packs/Kora/Kora%20-%202025%20only/Kora%202025%20Project%20Guide.md)
-- [Edit the Kora 2025 Database Setup Guide](project%20packs/Kora/Kora%20-%202025%20only/Kora%202025%20Database%20Setup%20Guide.md)
+- [View the Kora 2025 Project Guide](project%20packs/Kora/Kora%20-%202025%20only/Kora%202025%20Project%20Guide.md)
+- [View the Kora 2025 Database Setup Guide](project%20packs/Kora/Kora%20-%202025%20only/Kora%202025%20Database%20Setup%20Guide.md)
 - [Download the complete ZIP](project%20packs/Kora/Kora%20-%202025%20only/Kora-2025-only.zip?raw=true)
 - [Browse individual project files](project%20packs/Kora/Kora%20-%202025%20only/)
 
