@@ -1,0 +1,501 @@
+﻿round_id,employee_id,assignment_id_at_assessment,eligible,assessment_score,selected,decision_reason
+1,EMP0007,8,1,65.48,0,Limited positions
+1,EMP0019,56,1,80.12,0,Limited positions
+1,EMP0025,82,1,59.59,0,Limited positions
+1,EMP0031,110,1,90.43,1,Selected by assessment rank
+1,EMP0037,133,1,79.6,0,Limited positions
+1,EMP0049,174,1,82.45,0,Limited positions
+1,EMP0055,201,1,88.24,0,Limited positions
+1,EMP0061,224,1,64.82,0,Limited positions
+1,EMP0067,250,1,66.77,0,Limited positions
+1,EMP0073,280,1,55.09,0,Limited positions
+1,EMP0079,303,1,82.31,0,Limited positions
+1,EMP0085,330,1,80.01,0,Limited positions
+1,EMP0091,355,1,63.19,0,Limited positions
+1,EMP0097,376,1,58.13,0,Limited positions
+1,EMP0103,394,1,65.1,0,Limited positions
+1,EMP0121,468,1,89.33,1,
+1,EMP0127,499,1,62.06,0,Limited positions
+1,EMP0133,526,1,83.11,0,Limited positions
+1,EMP0150,606,1,68.0,0,Limited positions
+1,EMP0151,609,1,63.95,0,Limited positions
+1,EMP0157,627,1,83.38,0,Limited positions
+1,EMP0163,655,1,86.72,0,Limited positions
+1,EMP0180,736,1,70.04,0,Limited positions
+1,EMP0193,781,1,63.99,0,Limited positions
+1,EMP0247,935,1,,0,Limited positions
+2,EMP0008,13,1,91.34,0,
+2,EMP0014,31,1,64.62,0,Limited positions
+2,EMP0026,87,1,81.14,0,Limited positions
+2,EMP0050,179,1,91.29,0,Limited positions
+2,EMP0056,206,1,85.37,0,Limited positions
+2,EMP0062,229,1,73.31,0,Limited positions
+2,EMP0068,255,1,,0,Limited positions
+2,EMP0074,285,1,59.33,0,Limited positions
+2,EMP0080,308,1,55.03,0,Limited positions
+2,EMP0086,335,1,61.17,0,Limited positions
+2,EMP0092,360,1,90.44,0,Limited positions
+2,EMP0098,381,1,93.73,1,Selected by assessment rank
+2,EMP0115,444,1,66.62,0,Limited positions
+2,EMP0116,449,1,61.52,0,Limited positions
+2,EMP0122,473,1,87.57,0,Limited positions
+2,EMP0134,531,1,82.79,0,Limited positions
+2,EMP0146,585,1,55.84,0,
+2,EMP0152,614,1,91.78,0,Limited positions
+2,EMP0164,660,1,60.72,0,Limited positions
+2,EMP0175,712,1,65.84,0,Limited positions
+2,EMP0176,717,1,78.52,0,Limited positions
+2,EMP0188,761,1,65.2,0,Limited positions
+2,EMP0248,940,1,89.63,0,Limited positions
+2,EMP0254,957,1,91.89,0,Limited positions
+2,EMP0296,1096,1,88.77,0,Limited positions
+2,EMP0338,1218,1,72.74,0,Limited positions
+3,EMP0015,36,1,69.17,0,Limited positions
+3,EMP0021,62,1,77.8,0,Limited positions
+3,EMP0027,92,1,88.79,1,Selected by assessment rank
+3,EMP0039,139,1,63.66,0,Limited positions
+3,EMP0051,184,1,67.04,0,Limited positions
+3,EMP0057,211,1,66.01,0,Limited positions
+3,EMP0063,234,1,86.53,1,
+3,EMP0069,260,1,78.23,0,
+3,EMP0075,290,1,83.14,0,Limited positions
+3,EMP0087,340,1,,0,Limited positions
+3,EMP0093,365,1,85.65,0,Limited positions
+3,EMP0099,386,1,84.11,0,Limited positions
+3,EMP0110,421,1,76.15,0,Limited positions
+3,EMP0111,426,1,85.12,0,Limited positions
+3,EMP0117,451,1,57.46,0,Limited positions
+3,EMP0123,478,1,83.91,0,Limited positions
+3,EMP0129,505,1,82.83,0,Limited positions
+3,EMP0140,557,1,72.77,0,Limited positions
+3,EMP0141,562,1,83.56,0,Limited positions
+3,EMP0147,590,1,76.2,0,Limited positions
+3,EMP0159,634,1,67.58,0,Limited positions
+3,EMP0170,688,1,83.82,0,Limited positions
+3,EMP0171,691,1,70.55,0,Limited positions
+3,EMP0177,722,1,83.95,0,Limited positions
+4,EMP0010,19,1,90.76,0,Limited positions
+4,EMP0016,41,1,93.18,0,Limited positions
+4,EMP0022,67,1,65.78,0,Limited positions
+4,EMP0028,98,1,72.22,0,Limited positions
+4,EMP0034,118,1,76.31,0,Limited positions
+4,EMP0040,144,1,76.95,0,Limited positions
+4,EMP0052,189,1,79.07,0,Limited positions
+4,EMP0058,216,1,82.27,0,Limited positions
+4,EMP0070,265,1,65.49,0,Limited positions
+4,EMP0082,314,1,86.12,0,Limited positions
+4,EMP0105,401,1,61.26,0,Limited positions
+4,EMP0106,406,1,93.45,0,Limited positions
+4,EMP0112,431,1,64.58,0,Limited positions
+4,EMP0118,456,1,90.25,0,Limited positions
+4,EMP0124,483,1,93.92,1,Selected by assessment rank
+4,EMP0135,537,1,92.59,0,Limited positions
+4,EMP0136,542,1,60.64,0,Limited positions
+4,EMP0142,567,1,94.13,1,Selected by assessment rank
+4,EMP0148,595,1,,0,Limited positions
+4,EMP0154,617,1,86.09,0,Limited positions
+4,EMP0165,666,1,58.6,0,Limited positions
+4,EMP0166,671,1,91.89,0,Limited positions
+4,EMP0172,696,1,63.3,0,Limited positions
+4,EMP0178,725,1,56.5,0,Limited positions
+4,EMP0340,1226,1,66.55,0,Limited positions
+5,EMP0017,46,1,93.93,1,Selected by assessment rank
+5,EMP0023,72,1,78.97,0,Limited positions
+5,EMP0029,103,1,76.71,0,Limited positions
+5,EMP0035,123,1,91.0,0,Limited positions
+5,EMP0041,149,1,58.88,0,Limited positions
+5,EMP0047,164,1,82.38,0,Limited positions
+5,EMP0053,194,1,76.22,0,Limited positions
+5,EMP0065,240,1,71.48,0,Limited positions
+5,EMP0071,270,1,85.66,0,Limited positions
+5,EMP0083,319,1,84.81,0,Limited positions
+5,EMP0089,344,1,85.84,0,Limited positions
+5,EMP0113,436,1,88.09,0,Limited positions
+5,EMP0119,462,1,92.04,0,Limited positions
+5,EMP0130,511,1,81.32,0,Limited positions
+5,EMP0131,516,1,66.5,0,Limited positions
+5,EMP0143,572,1,73.32,0,
+5,EMP0149,600,1,94.8,1,Selected by assessment rank
+5,EMP0160,640,1,86.73,0,Limited positions
+5,EMP0161,645,1,93.72,0,Limited positions
+5,EMP0167,676,1,67.56,0,
+5,EMP0173,701,1,68.46,0,Limited positions
+5,EMP0179,730,1,56.89,0,Limited positions
+5,EMP0341,1232,1,72.65,0,Limited positions
+6,EMP0012,25,1,91.36,0,Limited positions
+6,EMP0018,51,1,,0,Limited positions
+6,EMP0024,77,1,78.21,0,Limited positions
+6,EMP0036,128,1,63.29,0,Limited positions
+6,EMP0042,154,1,91.54,0,Limited positions
+6,EMP0048,169,1,67.31,0,
+6,EMP0054,196,1,72.47,0,Limited positions
+6,EMP0060,219,1,58.79,0,Limited positions
+6,EMP0066,245,1,72.05,0,Limited positions
+6,EMP0072,275,1,59.05,0,Limited positions
+6,EMP0090,349,1,64.63,0,Limited positions
+6,EMP0096,374,1,,0,Limited positions
+6,EMP0108,413,1,93.54,1,Selected by assessment rank
+6,EMP0125,489,1,79.18,0,Limited positions
+6,EMP0126,494,1,85.96,0,
+6,EMP0132,521,1,86.28,0,Limited positions
+6,EMP0138,549,1,94.84,1,Selected by assessment rank
+6,EMP0144,577,1,87.57,0,Limited positions
+6,EMP0162,650,1,59.2,0,
+6,EMP0168,681,1,62.42,0,Limited positions
+6,EMP0174,706,1,80.39,0,Limited positions
+6,EMP0186,754,1,76.33,0,
+6,EMP0234,899,1,64.25,0,Limited positions
+6,EMP0300,1104,1,57.7,0,Limited positions
+7,EMP0007,9,1,90.81,0,Limited positions
+7,EMP0019,57,1,89.97,0,Limited positions
+7,EMP0025,83,1,65.22,0,Limited positions
+7,EMP0037,134,1,75.16,0,Limited positions
+7,EMP0049,175,1,77.81,0,Limited positions
+7,EMP0055,202,1,83.54,0,Limited positions
+7,EMP0061,225,1,70.15,0,Limited positions
+7,EMP0067,251,1,79.44,0,Limited positions
+7,EMP0073,281,1,73.64,0,Limited positions
+7,EMP0079,304,1,85.78,0,Limited positions
+7,EMP0085,331,1,71.4,0,Limited positions
+7,EMP0091,356,1,56.95,0,Limited positions
+7,EMP0097,377,1,93.08,1,
+7,EMP0103,395,1,64.59,0,Limited positions
+7,EMP0127,500,1,59.88,0,Limited positions
+7,EMP0133,527,1,,0,Limited positions
+7,EMP0151,610,1,83.22,0,Limited positions
+7,EMP0157,628,1,62.34,0,Limited positions
+7,EMP0163,656,1,72.49,0,Limited positions
+7,EMP0180,737,1,84.47,0,Limited positions
+7,EMP0193,782,1,,0,Limited positions
+7,EMP0217,855,1,89.01,0,Limited positions
+7,EMP0229,881,1,87.18,0,Limited positions
+7,EMP0247,936,1,72.46,0,
+7,EMP0295,1091,1,80.85,0,Limited positions
+7,EMP0300,1106,1,58.75,0,Limited positions
+7,EMP0313,1141,1,74.97,0,Limited positions
+7,EMP0355,1271,1,81.54,0,Limited positions
+7,EMP0360,1288,1,90.87,1,Selected by assessment rank
+7,EMP0367,1304,1,68.49,0,Limited positions
+8,EMP0008,14,1,72.84,0,Limited positions
+8,EMP0014,32,1,94.75,0,Limited positions
+8,EMP0026,88,1,57.45,0,Limited positions
+8,EMP0050,180,1,65.78,0,Limited positions
+8,EMP0056,207,1,74.27,0,Limited positions
+8,EMP0062,230,1,76.29,0,Limited positions
+8,EMP0068,256,1,73.9,0,Limited positions
+8,EMP0074,286,1,64.49,0,
+8,EMP0080,309,1,81.91,0,Limited positions
+8,EMP0086,336,1,57.79,0,Limited positions
+8,EMP0092,361,1,81.4,0,Limited positions
+8,EMP0115,445,1,73.62,0,Limited positions
+8,EMP0122,474,1,60.39,0,Limited positions
+8,EMP0134,532,1,55.46,0,Limited positions
+8,EMP0146,586,1,93.59,0,Limited positions
+8,EMP0164,661,1,57.64,0,Limited positions
+8,EMP0175,713,1,91.73,0,Limited positions
+8,EMP0176,718,1,63.74,0,Limited positions
+8,EMP0188,762,1,64.68,0,Limited positions
+8,EMP0194,786,1,56.9,0,Limited positions
+8,EMP0205,813,1,78.8,0,Limited positions
+8,EMP0248,941,1,76.03,0,Limited positions
+8,EMP0254,958,1,61.94,0,Limited positions
+8,EMP0278,1034,1,80.48,0,Limited positions
+8,EMP0325,1177,1,94.88,1,Selected by assessment rank
+8,EMP0338,1219,1,86.23,0,Limited positions
+9,EMP0015,37,1,69.39,0,Limited positions
+9,EMP0021,63,1,69.63,0,Limited positions
+9,EMP0039,140,1,65.56,0,Limited positions
+9,EMP0051,185,1,84.39,0,Limited positions
+9,EMP0057,212,1,74.06,0,Limited positions
+9,EMP0069,261,1,81.34,0,Limited positions
+9,EMP0075,291,1,66.57,0,Limited positions
+9,EMP0093,366,1,68.11,0,Limited positions
+9,EMP0099,387,1,87.29,0,Limited positions
+9,EMP0110,422,1,88.24,0,Limited positions
+9,EMP0111,427,1,88.69,0,Limited positions
+9,EMP0117,452,1,84.06,0,Limited positions
+9,EMP0123,479,1,73.34,0,Limited positions
+9,EMP0129,506,1,63.76,0,Limited positions
+9,EMP0140,558,1,87.44,0,Limited positions
+9,EMP0141,563,1,63.51,0,Limited positions
+9,EMP0147,591,1,75.1,0,Limited positions
+9,EMP0159,635,1,85.1,0,Limited positions
+9,EMP0171,692,1,89.48,0,Limited positions
+9,EMP0207,821,1,66.66,0,Limited positions
+9,EMP0261,979,1,91.78,1,Selected by assessment rank
+9,EMP0320,1159,1,72.2,0,Limited positions
+9,EMP0327,1185,1,73.97,0,Limited positions
+9,EMP0339,1222,1,56.48,0,
+9,EMP0345,1245,1,89.51,0,Limited positions
+9,EMP0351,1260,1,79.25,0,Limited positions
+9,EMP0357,1277,1,90.59,1,Selected by assessment rank
+10,EMP0010,20,1,87.42,0,Limited positions
+10,EMP0016,42,1,57.45,0,Limited positions
+10,EMP0022,68,1,,0,Limited positions
+10,EMP0028,99,1,63.9,0,Limited positions
+10,EMP0034,119,1,,0,Limited positions
+10,EMP0040,145,1,81.44,0,Limited positions
+10,EMP0052,190,1,81.24,0,Limited positions
+10,EMP0070,266,1,87.25,0,Limited positions
+10,EMP0082,315,1,85.09,0,Limited positions
+10,EMP0105,402,1,90.67,1,Selected by assessment rank
+10,EMP0106,407,1,59.96,0,Limited positions
+10,EMP0112,432,1,80.75,0,Limited positions
+10,EMP0118,457,1,58.66,0,Limited positions
+10,EMP0135,538,1,94.43,1,Selected by assessment rank
+10,EMP0136,543,1,89.14,0,Limited positions
+10,EMP0148,596,1,84.43,0,Limited positions
+10,EMP0154,618,1,85.66,0,Limited positions
+10,EMP0165,667,1,80.36,0,Limited positions
+10,EMP0166,672,1,76.65,0,Limited positions
+10,EMP0172,697,1,,0,Limited positions
+10,EMP0178,726,1,71.02,0,Limited positions
+10,EMP0196,791,1,77.14,0,Limited positions
+10,EMP0202,805,1,67.72,0,Limited positions
+10,EMP0214,843,1,61.26,0,Limited positions
+10,EMP0255,962,1,58.85,0,
+10,EMP0274,1017,1,65.96,0,Limited positions
+10,EMP0310,1133,1,64.59,0,Limited positions
+10,EMP0358,1281,1,83.84,0,Limited positions
+11,EMP0023,73,1,88.87,0,Limited positions
+11,EMP0029,104,1,71.82,0,
+11,EMP0035,124,1,71.35,0,Limited positions
+11,EMP0041,150,1,78.86,0,Limited positions
+11,EMP0047,165,1,92.41,0,Limited positions
+11,EMP0065,241,1,84.34,0,Limited positions
+11,EMP0071,271,1,85.03,0,Limited positions
+11,EMP0077,298,1,62.3,0,Limited positions
+11,EMP0083,320,1,74.51,0,Limited positions
+11,EMP0089,345,1,82.75,0,Limited positions
+11,EMP0113,437,1,88.32,0,Limited positions
+11,EMP0119,463,1,68.18,0,Limited positions
+11,EMP0130,512,1,71.91,0,Limited positions
+11,EMP0131,517,1,92.25,0,Limited positions
+11,EMP0143,573,1,80.09,0,Limited positions
+11,EMP0160,641,1,60.23,0,Limited positions
+11,EMP0161,646,1,,0,Limited positions
+11,EMP0167,677,1,89.47,0,Limited positions
+11,EMP0173,702,1,93.7,1,
+11,EMP0179,731,1,,0,Limited positions
+11,EMP0190,768,1,63.21,0,Limited positions
+11,EMP0191,773,1,94.81,1,Selected by assessment rank
+11,EMP0263,986,1,,0,Limited positions
+11,EMP0275,1021,1,76.13,0,Limited positions
+11,EMP0281,1049,1,60.89,0,Limited positions
+11,EMP0287,1069,1,58.6,0,Limited positions
+11,EMP0329,1192,1,87.87,0,Limited positions
+11,EMP0335,1208,1,91.58,0,Limited positions
+11,EMP0340,1228,1,56.68,0,Limited positions
+11,EMP0341,1233,1,62.16,0,Limited positions
+11,EMP0370,1314,1,76.76,0,Limited positions
+12,EMP0012,26,1,76.05,0,
+12,EMP0018,52,1,86.06,0,
+12,EMP0024,78,1,66.86,0,
+12,EMP0036,129,1,74.91,0,Limited positions
+12,EMP0042,155,1,56.95,0,Limited positions
+12,EMP0048,170,1,,0,Limited positions
+12,EMP0054,197,1,59.77,0,Limited positions
+12,EMP0060,220,1,83.46,0,Limited positions
+12,EMP0066,246,1,63.99,0,Limited positions
+12,EMP0072,276,1,87.17,0,Limited positions
+12,EMP0084,326,1,91.98,0,Limited positions
+12,EMP0090,350,1,79.32,0,Limited positions
+12,EMP0125,490,1,61.15,0,Limited positions
+12,EMP0126,495,1,68.12,0,Limited positions
+12,EMP0132,522,1,71.3,0,Limited positions
+12,EMP0144,578,1,,0,Limited positions
+12,EMP0162,651,1,92.99,1,Selected by assessment rank
+12,EMP0168,682,1,55.33,0,Limited positions
+12,EMP0174,707,1,78.96,0,Limited positions
+12,EMP0186,755,1,90.6,0,Limited positions
+12,EMP0215,849,1,58.93,0,Limited positions
+12,EMP0234,900,1,55.95,0,Limited positions
+12,EMP0245,928,1,66.98,0,Limited positions
+12,EMP0246,932,1,58.68,0,Limited positions
+12,EMP0258,970,1,90.14,0,Limited positions
+12,EMP0294,1087,1,93.99,1,Selected by assessment rank
+12,EMP0324,1171,1,92.68,0,Limited positions
+12,EMP0342,1237,1,67.6,0,Limited positions
+13,EMP0007,10,1,65.63,0,Limited positions
+13,EMP0019,58,1,84.64,0,Limited positions
+13,EMP0025,84,1,70.76,0,Limited positions
+13,EMP0037,135,1,76.25,0,Limited positions
+13,EMP0049,176,1,57.4,0,Limited positions
+13,EMP0055,203,1,88.72,0,Limited positions
+13,EMP0061,226,1,91.05,0,Limited positions
+13,EMP0067,252,1,93.98,0,Limited positions
+13,EMP0073,282,1,63.82,0,Limited positions
+13,EMP0079,305,1,94.59,1,Selected by assessment rank
+13,EMP0085,332,1,91.79,0,Limited positions
+13,EMP0091,357,1,,0,Limited positions
+13,EMP0103,396,1,62.6,0,Limited positions
+13,EMP0127,501,1,69.44,0,Limited positions
+13,EMP0133,528,1,94.32,1,Selected by assessment rank
+13,EMP0151,611,1,86.0,0,
+13,EMP0157,629,1,,0,Limited positions
+13,EMP0163,657,1,75.0,0,Limited positions
+13,EMP0180,738,1,80.88,0,Limited positions
+13,EMP0193,783,1,56.22,0,Limited positions
+13,EMP0211,834,1,61.34,0,Limited positions
+13,EMP0217,856,1,93.44,0,Limited positions
+13,EMP0229,882,1,58.08,0,Limited positions
+13,EMP0241,918,1,,0,Limited positions
+13,EMP0247,937,1,58.07,0,Limited positions
+13,EMP0259,974,1,71.9,0,Limited positions
+13,EMP0277,1030,1,76.48,0,Limited positions
+13,EMP0300,1107,1,67.25,0,Limited positions
+13,EMP0301,1112,1,76.23,0,Limited positions
+13,EMP0337,1215,1,61.56,0,Limited positions
+13,EMP0367,1305,1,91.58,0,Limited positions
+14,EMP0008,15,1,70.69,0,Limited positions
+14,EMP0014,33,1,72.31,0,Limited positions
+14,EMP0026,89,1,68.07,0,Limited positions
+14,EMP0050,181,1,90.56,0,Limited positions
+14,EMP0056,208,1,71.25,0,
+14,EMP0062,231,1,91.08,0,Limited positions
+14,EMP0068,257,1,83.77,0,Limited positions
+14,EMP0074,287,1,83.36,0,Limited positions
+14,EMP0080,310,1,62.21,0,Limited positions
+14,EMP0086,337,1,89.29,0,Limited positions
+14,EMP0092,362,1,72.69,0,Limited positions
+14,EMP0115,446,1,93.79,0,Limited positions
+14,EMP0122,475,1,55.77,0,Limited positions
+14,EMP0134,533,1,87.73,0,
+14,EMP0146,587,1,77.91,0,Limited positions
+14,EMP0164,662,1,64.73,0,Limited positions
+14,EMP0175,714,1,,0,Limited positions
+14,EMP0176,719,1,83.14,0,Limited positions
+14,EMP0188,763,1,87.33,0,Limited positions
+14,EMP0194,787,1,55.53,0,Limited positions
+14,EMP0205,814,1,85.7,0,Limited positions
+14,EMP0206,817,1,71.65,0,Limited positions
+14,EMP0224,870,1,83.66,0,Limited positions
+14,EMP0248,942,1,72.73,0,Limited positions
+14,EMP0278,1035,1,92.74,0,Limited positions
+14,EMP0290,1075,1,57.15,0,Limited positions
+14,EMP0295,1093,1,81.73,0,Limited positions
+14,EMP0308,1128,1,83.87,0,Limited positions
+14,EMP0355,1273,1,94.91,1,Selected by assessment rank
+15,EMP0015,38,1,58.73,0,Limited positions
+15,EMP0021,64,1,74.36,0,Limited positions
+15,EMP0039,141,1,69.41,0,Limited positions
+15,EMP0051,186,1,71.99,0,Limited positions
+15,EMP0057,213,1,62.76,0,Limited positions
+15,EMP0069,262,1,70.66,0,Limited positions
+15,EMP0075,292,1,66.54,0,Limited positions
+15,EMP0093,367,1,85.55,1,Selected by assessment rank
+15,EMP0099,388,1,62.46,0,Limited positions
+15,EMP0110,423,1,73.54,0,Limited positions
+15,EMP0111,428,1,77.77,0,Limited positions
+15,EMP0117,453,1,72.15,0,Limited positions
+15,EMP0123,480,1,80.17,0,Limited positions
+15,EMP0129,507,1,71.17,0,
+15,EMP0140,559,1,74.96,0,
+15,EMP0141,564,1,80.04,0,Limited positions
+15,EMP0147,592,1,62.25,0,Limited positions
+15,EMP0159,636,1,78.62,0,Limited positions
+15,EMP0171,693,1,64.05,0,Limited positions
+15,EMP0207,822,1,69.73,0,Limited positions
+15,EMP0230,887,1,83.8,0,Limited positions
+15,EMP0231,891,1,56.92,0,Limited positions
+15,EMP0273,1014,1,67.38,0,
+15,EMP0339,1223,1,94.84,1,Selected by assessment rank
+15,EMP0363,1297,1,73.9,0,Limited positions
+15,EMP0369,1309,1,,0,Limited positions
+16,EMP0010,21,1,85.48,0,Limited positions
+16,EMP0016,43,1,83.62,0,Limited positions
+16,EMP0022,69,1,92.09,1,Selected by assessment rank
+16,EMP0028,100,1,87.04,0,Limited positions
+16,EMP0034,120,1,89.58,0,Limited positions
+16,EMP0040,146,1,61.75,0,Limited positions
+16,EMP0052,191,1,77.79,0,Limited positions
+16,EMP0070,267,1,69.52,0,Limited positions
+16,EMP0082,316,1,62.32,0,Limited positions
+16,EMP0106,408,1,,0,Limited positions
+16,EMP0112,433,1,89.7,0,Limited positions
+16,EMP0118,458,1,63.69,0,Limited positions
+16,EMP0136,544,1,,0,Limited positions
+16,EMP0148,597,1,86.03,0,Limited positions
+16,EMP0154,619,1,78.79,0,Limited positions
+16,EMP0165,668,1,58.82,0,Limited positions
+16,EMP0166,673,1,68.95,0,Limited positions
+16,EMP0172,698,1,91.28,1,Selected by assessment rank
+16,EMP0178,727,1,88.72,0,Limited positions
+16,EMP0196,792,1,75.77,0,Limited positions
+16,EMP0202,806,1,66.74,0,
+16,EMP0214,844,1,73.68,0,Limited positions
+16,EMP0255,963,1,72.29,0,Limited positions
+16,EMP0262,983,1,87.44,0,Limited positions
+16,EMP0274,1018,1,64.74,0,Limited positions
+16,EMP0286,1066,1,68.51,0,
+16,EMP0334,1205,1,56.25,0,Limited positions
+16,EMP0345,1247,1,67.28,0,Limited positions
+16,EMP0352,1263,1,71.12,0,Limited positions
+17,EMP0023,74,1,72.84,0,Limited positions
+17,EMP0029,105,1,84.2,0,Limited positions
+17,EMP0035,125,1,81.68,0,Limited positions
+17,EMP0041,151,1,56.02,0,Limited positions
+17,EMP0047,166,1,80.06,0,Limited positions
+17,EMP0065,242,1,66.02,0,Limited positions
+17,EMP0071,272,1,,0,Limited positions
+17,EMP0077,299,1,91.83,0,
+17,EMP0083,321,1,93.41,0,Limited positions
+17,EMP0089,346,1,85.18,0,Limited positions
+17,EMP0113,438,1,92.43,0,Limited positions
+17,EMP0119,464,1,91.26,0,Limited positions
+17,EMP0130,513,1,59.26,0,Limited positions
+17,EMP0131,518,1,57.1,0,Limited positions
+17,EMP0143,574,1,89.55,0,Limited positions
+17,EMP0160,642,1,91.06,0,Limited positions
+17,EMP0161,647,1,82.18,0,Limited positions
+17,EMP0167,678,1,72.03,0,Limited positions
+17,EMP0179,732,1,79.35,0,Limited positions
+17,EMP0190,769,1,55.11,0,Limited positions
+17,EMP0209,829,1,80.94,0,Limited positions
+17,EMP0227,876,1,94.93,1,Selected by assessment rank
+17,EMP0263,987,1,88.13,0,Limited positions
+17,EMP0269,1005,1,85.93,0,Limited positions
+17,EMP0281,1050,1,58.96,0,Limited positions
+17,EMP0293,1084,1,87.63,0,Limited positions
+17,EMP0310,1135,1,82.27,0,Limited positions
+17,EMP0340,1229,1,94.8,1,Selected by assessment rank
+17,EMP0341,1234,1,75.55,0,Limited positions
+17,EMP0353,1267,1,79.55,0,Limited positions
+17,EMP0370,1315,1,71.11,0,Limited positions
+17,EMP0371,1322,1,68.02,0,Limited positions
+18,EMP0012,27,1,77.57,0,Limited positions
+18,EMP0018,53,1,93.79,1,Selected by assessment rank
+18,EMP0024,79,1,62.13,0,Limited positions
+18,EMP0036,130,1,88.67,0,
+18,EMP0042,156,1,71.76,0,
+18,EMP0048,171,1,79.52,0,Limited positions
+18,EMP0054,198,1,84.88,0,Limited positions
+18,EMP0060,221,1,,0,
+18,EMP0066,247,1,75.07,0,
+18,EMP0072,277,1,64.05,0,Limited positions
+18,EMP0084,327,1,75.26,0,Limited positions
+18,EMP0090,351,1,91.26,0,
+18,EMP0125,491,1,67.19,0,Limited positions
+18,EMP0126,496,1,79.46,0,Limited positions
+18,EMP0132,523,1,72.04,0,Limited positions
+18,EMP0144,579,1,76.25,0,Limited positions
+18,EMP0168,683,1,74.75,0,Limited positions
+18,EMP0174,708,1,59.45,0,Limited positions
+18,EMP0185,751,1,64.6,0,Limited positions
+18,EMP0186,756,1,84.89,0,Limited positions
+18,EMP0192,778,1,58.29,0,Limited positions
+18,EMP0198,798,1,72.94,0,Limited positions
+18,EMP0215,850,1,,0,Limited positions
+18,EMP0234,901,1,,0,Limited positions
+18,EMP0245,929,1,74.21,0,Limited positions
+18,EMP0246,933,1,94.07,1,Selected by assessment rank
+18,EMP0258,971,1,82.88,0,Limited positions
+18,EMP0264,991,1,61.71,0,Limited positions
+18,EMP0275,1023,1,72.7,0,Limited positions
+18,EMP0276,1027,1,83.12,0,
+18,EMP0282,1054,1,,0,Limited positions
+18,EMP0306,1123,1,63.56,0,Limited positions
+18,EMP0324,1172,1,88.68,0,Limited positions
+18,EMP0335,1210,1,84.03,0,Limited positions
+18,EMP0342,1238,1,82.21,0,Limited positions
+18,EMP0348,1254,1,81.65,0,Limited positions
