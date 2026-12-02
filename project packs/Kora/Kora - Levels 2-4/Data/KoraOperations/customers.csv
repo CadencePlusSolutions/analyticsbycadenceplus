@@ -1,0 +1,801 @@
+﻿customer_id,customer_name,region_name,segment
+CUS0001,Kora Customer 0001,South West,Corporate
+CUS0002,Kora Customer 0002,South South,Corporate
+CUS0003,Kora Customer 0003,South East,Public sector
+CUS0004,Kora Customer 0004,North Central,Public sector
+CUS0005,Kora Customer 0005,North West,Small business
+CUS0006,Kora Customer 0006,North East,Public sector
+CUS0007,Kora Customer 0007,South West,Corporate
+CUS0008,Kora Customer 0008,South South,Public sector
+CUS0009,Kora Customer 0009,South East,Small business
+CUS0010,Kora Customer 0010,North Central,Small business
+CUS0011,Kora Customer 0011,North West,Public sector
+CUS0012,Kora Customer 0012,North East,Small business
+CUS0013,Kora Customer 0013,South West,Small business
+CUS0014,Kora Customer 0014,South South,Small business
+CUS0015,Kora Customer 0015,South East,Corporate
+CUS0016,Kora Customer 0016,North Central,Small business
+CUS0017,Kora Customer 0017,North West,Small business
+CUS0018,Kora Customer 0018,North East,Public sector
+CUS0019,Kora Customer 0019,South West,Corporate
+CUS0020,Kora Customer 0020,South South,Public sector
+CUS0021,Kora Customer 0021,South East,Public sector
+CUS0022,Kora Customer 0022,North Central,Public sector
+CUS0023,Kora Customer 0023,North West,Public sector
+CUS0024,Kora Customer 0024,North East,Public sector
+CUS0025,Kora Customer 0025,South West,Public sector
+CUS0026,Kora Customer 0026,South South,Corporate
+CUS0027,Kora Customer 0027,South East,Small business
+CUS0028,Kora Customer 0028,North Central,Corporate
+CUS0029,Kora Customer 0029,North West,Corporate
+CUS0030,Kora Customer 0030,North East,Public sector
+CUS0031,Kora Customer 0031,South West,Public sector
+CUS0032,Kora Customer 0032,South South,Corporate
+CUS0033,Kora Customer 0033,South East,Corporate
+CUS0034,Kora Customer 0034,North Central,Corporate
+CUS0035,Kora Customer 0035,North West,Public sector
+CUS0036,Kora Customer 0036,North East,Public sector
+CUS0037,Kora Customer 0037,South West,Corporate
+CUS0038,Kora Customer 0038,South South,Public sector
+CUS0039,Kora Customer 0039,South East,Corporate
+CUS0040,Kora Customer 0040,North Central,Corporate
+CUS0041,Kora Customer 0041,North West,Public sector
+CUS0042,Kora Customer 0042,North East,Small business
+CUS0043,Kora Customer 0043,South West,Public sector
+CUS0044,Kora Customer 0044,South South,Public sector
+CUS0045,Kora Customer 0045,South East,Corporate
+CUS0046,Kora Customer 0046,North Central,Public sector
+CUS0047,Kora Customer 0047,North West,Small business
+CUS0048,Kora Customer 0048,North East,Public sector
+CUS0049,Kora Customer 0049,South West,Small business
+CUS0050,Kora Customer 0050,South South,Small business
+CUS0051,Kora Customer 0051,South East,Public sector
+CUS0052,Kora Customer 0052,North Central,Public sector
+CUS0053,Kora Customer 0053,North West,Public sector
+CUS0054,Kora Customer 0054,North East,Corporate
+CUS0055,Kora Customer 0055,South West,Small business
+CUS0056,Kora Customer 0056,South South,Corporate
+CUS0057,Kora Customer 0057,South East,Corporate
+CUS0058,Kora Customer 0058,North Central,Small business
+CUS0059,Kora Customer 0059,North West,Public sector
+CUS0060,Kora Customer 0060,North East,Public sector
+CUS0061,Kora Customer 0061,South West,Public sector
+CUS0062,Kora Customer 0062,South South,Corporate
+CUS0063,Kora Customer 0063,South East,Small business
+CUS0064,Kora Customer 0064,North Central,Small business
+CUS0065,Kora Customer 0065,North West,Public sector
+CUS0066,Kora Customer 0066,North East,Public sector
+CUS0067,Kora Customer 0067,South West,Small business
+CUS0068,Kora Customer 0068,South South,Public sector
+CUS0069,Kora Customer 0069,South East,Public sector
+CUS0070,Kora Customer 0070,North Central,Corporate
+CUS0071,Kora Customer 0071,North West,Corporate
+CUS0072,Kora Customer 0072,North East,Corporate
+CUS0073,Kora Customer 0073,South West,Small business
+CUS0074,Kora Customer 0074,South South,Corporate
+CUS0075,Kora Customer 0075,South East,Small business
+CUS0076,Kora Customer 0076,North Central,Small business
+CUS0077,Kora Customer 0077,North West,Public sector
+CUS0078,Kora Customer 0078,North East,Corporate
+CUS0079,Kora Customer 0079,South West,Public sector
+CUS0080,Kora Customer 0080,South South,Public sector
+CUS0081,Kora Customer 0081,South East,Public sector
+CUS0082,Kora Customer 0082,North Central,Small business
+CUS0083,Kora Customer 0083,North West,Public sector
+CUS0084,Kora Customer 0084,North East,Public sector
+CUS0085,Kora Customer 0085,South West,Public sector
+CUS0086,Kora Customer 0086,South South,Public sector
+CUS0087,Kora Customer 0087,South East,Corporate
+CUS0088,Kora Customer 0088,North Central,Public sector
+CUS0089,Kora Customer 0089,North West,Corporate
+CUS0090,Kora Customer 0090,North East,Small business
+CUS0091,Kora Customer 0091,South West,Corporate
+CUS0092,Kora Customer 0092,South South,Public sector
+CUS0093,Kora Customer 0093,South East,Corporate
+CUS0094,Kora Customer 0094,North Central,Public sector
+CUS0095,Kora Customer 0095,North West,Small business
+CUS0096,Kora Customer 0096,North East,Small business
+CUS0097,Kora Customer 0097,South West,Small business
+CUS0098,Kora Customer 0098,South South,Small business
+CUS0099,Kora Customer 0099,South East,Corporate
+CUS0100,Kora Customer 0100,North Central,Public sector
+CUS0101,Kora Customer 0101,North West,Small business
+CUS0102,Kora Customer 0102,North East,Corporate
+CUS0103,Kora Customer 0103,South West,Public sector
+CUS0104,Kora Customer 0104,South South,Corporate
+CUS0105,Kora Customer 0105,South East,Small business
+CUS0106,Kora Customer 0106,North Central,Small business
+CUS0107,Kora Customer 0107,North West,Corporate
+CUS0108,Kora Customer 0108,North East,Small business
+CUS0109,Kora Customer 0109,South West,Public sector
+CUS0110,Kora Customer 0110,South South,Corporate
+CUS0111,Kora Customer 0111,South East,Small business
+CUS0112,Kora Customer 0112,North Central,Public sector
+CUS0113,Kora Customer 0113,North West,Small business
+CUS0114,Kora Customer 0114,North East,Corporate
+CUS0115,Kora Customer 0115,South West,Public sector
+CUS0116,Kora Customer 0116,South South,Small business
+CUS0117,Kora Customer 0117,South East,Corporate
+CUS0118,Kora Customer 0118,North Central,Small business
+CUS0119,Kora Customer 0119,North West,Small business
+CUS0120,Kora Customer 0120,North East,Small business
+CUS0121,Kora Customer 0121,South West,Public sector
+CUS0122,Kora Customer 0122,South South,Corporate
+CUS0123,Kora Customer 0123,South East,Small business
+CUS0124,Kora Customer 0124,North Central,Corporate
+CUS0125,Kora Customer 0125,North West,Small business
+CUS0126,Kora Customer 0126,North East,Corporate
+CUS0127,Kora Customer 0127,South West,Corporate
+CUS0128,Kora Customer 0128,South South,Small business
+CUS0129,Kora Customer 0129,South East,Small business
+CUS0130,Kora Customer 0130,North Central,Public sector
+CUS0131,Kora Customer 0131,North West,Public sector
+CUS0132,Kora Customer 0132,North East,Small business
+CUS0133,Kora Customer 0133,South West,Small business
+CUS0134,Kora Customer 0134,South South,Corporate
+CUS0135,Kora Customer 0135,South East,Corporate
+CUS0136,Kora Customer 0136,North Central,Corporate
+CUS0137,Kora Customer 0137,North West,Corporate
+CUS0138,Kora Customer 0138,North East,Public sector
+CUS0139,Kora Customer 0139,South West,Small business
+CUS0140,Kora Customer 0140,South South,Corporate
+CUS0141,Kora Customer 0141,South East,Small business
+CUS0142,Kora Customer 0142,North Central,Small business
+CUS0143,Kora Customer 0143,North West,Corporate
+CUS0144,Kora Customer 0144,North East,Public sector
+CUS0145,Kora Customer 0145,South West,Public sector
+CUS0146,Kora Customer 0146,South South,Small business
+CUS0147,Kora Customer 0147,South East,Small business
+CUS0148,Kora Customer 0148,North Central,Public sector
+CUS0149,Kora Customer 0149,North West,Corporate
+CUS0150,Kora Customer 0150,North East,Public sector
+CUS0151,Kora Customer 0151,South West,Public sector
+CUS0152,Kora Customer 0152,South South,Corporate
+CUS0153,Kora Customer 0153,South East,Corporate
+CUS0154,Kora Customer 0154,North Central,Small business
+CUS0155,Kora Customer 0155,North West,Small business
+CUS0156,Kora Customer 0156,North East,Small business
+CUS0157,Kora Customer 0157,South West,Public sector
+CUS0158,Kora Customer 0158,South South,Corporate
+CUS0159,Kora Customer 0159,South East,Public sector
+CUS0160,Kora Customer 0160,North Central,Small business
+CUS0161,Kora Customer 0161,North West,Small business
+CUS0162,Kora Customer 0162,North East,Corporate
+CUS0163,Kora Customer 0163,South West,Small business
+CUS0164,Kora Customer 0164,South South,Small business
+CUS0165,Kora Customer 0165,South East,Corporate
+CUS0166,Kora Customer 0166,North Central,Corporate
+CUS0167,Kora Customer 0167,North West,Corporate
+CUS0168,Kora Customer 0168,North East,Public sector
+CUS0169,Kora Customer 0169,South West,Small business
+CUS0170,Kora Customer 0170,South South,Public sector
+CUS0171,Kora Customer 0171,South East,Corporate
+CUS0172,Kora Customer 0172,North Central,Small business
+CUS0173,Kora Customer 0173,North West,Small business
+CUS0174,Kora Customer 0174,North East,Public sector
+CUS0175,Kora Customer 0175,South West,Small business
+CUS0176,Kora Customer 0176,South South,Public sector
+CUS0177,Kora Customer 0177,South East,Small business
+CUS0178,Kora Customer 0178,North Central,Small business
+CUS0179,Kora Customer 0179,North West,Public sector
+CUS0180,Kora Customer 0180,North East,Public sector
+CUS0181,Kora Customer 0181,South West,Public sector
+CUS0182,Kora Customer 0182,South South,Public sector
+CUS0183,Kora Customer 0183,South East,Corporate
+CUS0184,Kora Customer 0184,North Central,Public sector
+CUS0185,Kora Customer 0185,North West,Corporate
+CUS0186,Kora Customer 0186,North East,Public sector
+CUS0187,Kora Customer 0187,South West,Small business
+CUS0188,Kora Customer 0188,South South,Public sector
+CUS0189,Kora Customer 0189,South East,Corporate
+CUS0190,Kora Customer 0190,North Central,Public sector
+CUS0191,Kora Customer 0191,North West,Public sector
+CUS0192,Kora Customer 0192,North East,Public sector
+CUS0193,Kora Customer 0193,South West,Small business
+CUS0194,Kora Customer 0194,South South,Small business
+CUS0195,Kora Customer 0195,South East,Small business
+CUS0196,Kora Customer 0196,North Central,Small business
+CUS0197,Kora Customer 0197,North West,Public sector
+CUS0198,Kora Customer 0198,North East,Corporate
+CUS0199,Kora Customer 0199,South West,Corporate
+CUS0200,Kora Customer 0200,South South,Small business
+CUS0201,Kora Customer 0201,South East,Public sector
+CUS0202,Kora Customer 0202,North Central,Small business
+CUS0203,Kora Customer 0203,North West,Public sector
+CUS0204,Kora Customer 0204,North East,Corporate
+CUS0205,Kora Customer 0205,South West,Small business
+CUS0206,Kora Customer 0206,South South,Small business
+CUS0207,Kora Customer 0207,South East,Corporate
+CUS0208,Kora Customer 0208,North Central,Corporate
+CUS0209,Kora Customer 0209,North West,Public sector
+CUS0210,Kora Customer 0210,North East,Small business
+CUS0211,Kora Customer 0211,South West,Public sector
+CUS0212,Kora Customer 0212,South South,Public sector
+CUS0213,Kora Customer 0213,South East,Small business
+CUS0214,Kora Customer 0214,North Central,Corporate
+CUS0215,Kora Customer 0215,North West,Small business
+CUS0216,Kora Customer 0216,North East,Public sector
+CUS0217,Kora Customer 0217,South West,Public sector
+CUS0218,Kora Customer 0218,South South,Small business
+CUS0219,Kora Customer 0219,South East,Corporate
+CUS0220,Kora Customer 0220,North Central,Small business
+CUS0221,Kora Customer 0221,North West,Small business
+CUS0222,Kora Customer 0222,North East,Small business
+CUS0223,Kora Customer 0223,South West,Small business
+CUS0224,Kora Customer 0224,South South,Public sector
+CUS0225,Kora Customer 0225,South East,Corporate
+CUS0226,Kora Customer 0226,North Central,Public sector
+CUS0227,Kora Customer 0227,North West,Public sector
+CUS0228,Kora Customer 0228,North East,Small business
+CUS0229,Kora Customer 0229,South West,Corporate
+CUS0230,Kora Customer 0230,South South,Small business
+CUS0231,Kora Customer 0231,South East,Public sector
+CUS0232,Kora Customer 0232,North Central,Public sector
+CUS0233,Kora Customer 0233,North West,Public sector
+CUS0234,Kora Customer 0234,North East,Public sector
+CUS0235,Kora Customer 0235,South West,Public sector
+CUS0236,Kora Customer 0236,South South,Corporate
+CUS0237,Kora Customer 0237,South East,Public sector
+CUS0238,Kora Customer 0238,North Central,Corporate
+CUS0239,Kora Customer 0239,North West,Public sector
+CUS0240,Kora Customer 0240,North East,Small business
+CUS0241,Kora Customer 0241,South West,Small business
+CUS0242,Kora Customer 0242,South South,Corporate
+CUS0243,Kora Customer 0243,South East,Small business
+CUS0244,Kora Customer 0244,North Central,Corporate
+CUS0245,Kora Customer 0245,North West,Public sector
+CUS0246,Kora Customer 0246,North East,Corporate
+CUS0247,Kora Customer 0247,South West,Corporate
+CUS0248,Kora Customer 0248,South South,Small business
+CUS0249,Kora Customer 0249,South East,Corporate
+CUS0250,Kora Customer 0250,North Central,Corporate
+CUS0251,Kora Customer 0251,North West,Small business
+CUS0252,Kora Customer 0252,North East,Public sector
+CUS0253,Kora Customer 0253,South West,Corporate
+CUS0254,Kora Customer 0254,South South,Corporate
+CUS0255,Kora Customer 0255,South East,Public sector
+CUS0256,Kora Customer 0256,North Central,Public sector
+CUS0257,Kora Customer 0257,North West,Small business
+CUS0258,Kora Customer 0258,North East,Small business
+CUS0259,Kora Customer 0259,South West,Corporate
+CUS0260,Kora Customer 0260,South South,Public sector
+CUS0261,Kora Customer 0261,South East,Public sector
+CUS0262,Kora Customer 0262,North Central,Small business
+CUS0263,Kora Customer 0263,North West,Public sector
+CUS0264,Kora Customer 0264,North East,Public sector
+CUS0265,Kora Customer 0265,South West,Small business
+CUS0266,Kora Customer 0266,South South,Small business
+CUS0267,Kora Customer 0267,South East,Public sector
+CUS0268,Kora Customer 0268,North Central,Public sector
+CUS0269,Kora Customer 0269,North West,Small business
+CUS0270,Kora Customer 0270,North East,Public sector
+CUS0271,Kora Customer 0271,South West,Small business
+CUS0272,Kora Customer 0272,South South,Small business
+CUS0273,Kora Customer 0273,South East,Small business
+CUS0274,Kora Customer 0274,North Central,Public sector
+CUS0275,Kora Customer 0275,North West,Public sector
+CUS0276,Kora Customer 0276,North East,Corporate
+CUS0277,Kora Customer 0277,South West,Small business
+CUS0278,Kora Customer 0278,South South,Public sector
+CUS0279,Kora Customer 0279,South East,Public sector
+CUS0280,Kora Customer 0280,North Central,Public sector
+CUS0281,Kora Customer 0281,North West,Public sector
+CUS0282,Kora Customer 0282,North East,Corporate
+CUS0283,Kora Customer 0283,South West,Public sector
+CUS0284,Kora Customer 0284,South South,Small business
+CUS0285,Kora Customer 0285,South East,Small business
+CUS0286,Kora Customer 0286,North Central,Public sector
+CUS0287,Kora Customer 0287,North West,Corporate
+CUS0288,Kora Customer 0288,North East,Public sector
+CUS0289,Kora Customer 0289,South West,Public sector
+CUS0290,Kora Customer 0290,South South,Public sector
+CUS0291,Kora Customer 0291,South East,Public sector
+CUS0292,Kora Customer 0292,North Central,Public sector
+CUS0293,Kora Customer 0293,North West,Public sector
+CUS0294,Kora Customer 0294,North East,Corporate
+CUS0295,Kora Customer 0295,South West,Public sector
+CUS0296,Kora Customer 0296,South South,Public sector
+CUS0297,Kora Customer 0297,South East,Corporate
+CUS0298,Kora Customer 0298,North Central,Small business
+CUS0299,Kora Customer 0299,North West,Small business
+CUS0300,Kora Customer 0300,North East,Corporate
+CUS0301,Kora Customer 0301,South West,Small business
+CUS0302,Kora Customer 0302,South South,Corporate
+CUS0303,Kora Customer 0303,South East,Public sector
+CUS0304,Kora Customer 0304,North Central,Public sector
+CUS0305,Kora Customer 0305,North West,Small business
+CUS0306,Kora Customer 0306,North East,Public sector
+CUS0307,Kora Customer 0307,South West,Small business
+CUS0308,Kora Customer 0308,South South,Small business
+CUS0309,Kora Customer 0309,South East,Corporate
+CUS0310,Kora Customer 0310,North Central,Small business
+CUS0311,Kora Customer 0311,North West,Corporate
+CUS0312,Kora Customer 0312,North East,Small business
+CUS0313,Kora Customer 0313,South West,Public sector
+CUS0314,Kora Customer 0314,South South,Small business
+CUS0315,Kora Customer 0315,South East,Public sector
+CUS0316,Kora Customer 0316,North Central,Public sector
+CUS0317,Kora Customer 0317,North West,Small business
+CUS0318,Kora Customer 0318,North East,Public sector
+CUS0319,Kora Customer 0319,South West,Public sector
+CUS0320,Kora Customer 0320,South South,Small business
+CUS0321,Kora Customer 0321,South East,Corporate
+CUS0322,Kora Customer 0322,North Central,Public sector
+CUS0323,Kora Customer 0323,North West,Corporate
+CUS0324,Kora Customer 0324,North East,Public sector
+CUS0325,Kora Customer 0325,South West,Corporate
+CUS0326,Kora Customer 0326,South South,Public sector
+CUS0327,Kora Customer 0327,South East,Small business
+CUS0328,Kora Customer 0328,North Central,Corporate
+CUS0329,Kora Customer 0329,North West,Small business
+CUS0330,Kora Customer 0330,North East,Corporate
+CUS0331,Kora Customer 0331,South West,Public sector
+CUS0332,Kora Customer 0332,South South,Corporate
+CUS0333,Kora Customer 0333,South East,Small business
+CUS0334,Kora Customer 0334,North Central,Public sector
+CUS0335,Kora Customer 0335,North West,Small business
+CUS0336,Kora Customer 0336,North East,Corporate
+CUS0337,Kora Customer 0337,South West,Corporate
+CUS0338,Kora Customer 0338,South South,Public sector
+CUS0339,Kora Customer 0339,South East,Corporate
+CUS0340,Kora Customer 0340,North Central,Corporate
+CUS0341,Kora Customer 0341,North West,Small business
+CUS0342,Kora Customer 0342,North East,Corporate
+CUS0343,Kora Customer 0343,South West,Small business
+CUS0344,Kora Customer 0344,South South,Corporate
+CUS0345,Kora Customer 0345,South East,Public sector
+CUS0346,Kora Customer 0346,North Central,Small business
+CUS0347,Kora Customer 0347,North West,Small business
+CUS0348,Kora Customer 0348,North East,Public sector
+CUS0349,Kora Customer 0349,South West,Corporate
+CUS0350,Kora Customer 0350,South South,Public sector
+CUS0351,Kora Customer 0351,South East,Corporate
+CUS0352,Kora Customer 0352,North Central,Public sector
+CUS0353,Kora Customer 0353,North West,Public sector
+CUS0354,Kora Customer 0354,North East,Corporate
+CUS0355,Kora Customer 0355,South West,Public sector
+CUS0356,Kora Customer 0356,South South,Corporate
+CUS0357,Kora Customer 0357,South East,Public sector
+CUS0358,Kora Customer 0358,North Central,Corporate
+CUS0359,Kora Customer 0359,North West,Small business
+CUS0360,Kora Customer 0360,North East,Public sector
+CUS0361,Kora Customer 0361,South West,Small business
+CUS0362,Kora Customer 0362,South South,Public sector
+CUS0363,Kora Customer 0363,South East,Corporate
+CUS0364,Kora Customer 0364,North Central,Corporate
+CUS0365,Kora Customer 0365,North West,Public sector
+CUS0366,Kora Customer 0366,North East,Corporate
+CUS0367,Kora Customer 0367,South West,Public sector
+CUS0368,Kora Customer 0368,South South,Public sector
+CUS0369,Kora Customer 0369,South East,Corporate
+CUS0370,Kora Customer 0370,North Central,Public sector
+CUS0371,Kora Customer 0371,North West,Public sector
+CUS0372,Kora Customer 0372,North East,Small business
+CUS0373,Kora Customer 0373,South West,Public sector
+CUS0374,Kora Customer 0374,South South,Small business
+CUS0375,Kora Customer 0375,South East,Public sector
+CUS0376,Kora Customer 0376,North Central,Corporate
+CUS0377,Kora Customer 0377,North West,Public sector
+CUS0378,Kora Customer 0378,North East,Corporate
+CUS0379,Kora Customer 0379,South West,Public sector
+CUS0380,Kora Customer 0380,South South,Corporate
+CUS0381,Kora Customer 0381,South East,Public sector
+CUS0382,Kora Customer 0382,North Central,Corporate
+CUS0383,Kora Customer 0383,North West,Corporate
+CUS0384,Kora Customer 0384,North East,Public sector
+CUS0385,Kora Customer 0385,South West,Corporate
+CUS0386,Kora Customer 0386,South South,Small business
+CUS0387,Kora Customer 0387,South East,Corporate
+CUS0388,Kora Customer 0388,North Central,Corporate
+CUS0389,Kora Customer 0389,North West,Corporate
+CUS0390,Kora Customer 0390,North East,Public sector
+CUS0391,Kora Customer 0391,South West,Small business
+CUS0392,Kora Customer 0392,South South,Small business
+CUS0393,Kora Customer 0393,South East,Public sector
+CUS0394,Kora Customer 0394,North Central,Small business
+CUS0395,Kora Customer 0395,North West,Small business
+CUS0396,Kora Customer 0396,North East,Public sector
+CUS0397,Kora Customer 0397,South West,Small business
+CUS0398,Kora Customer 0398,South South,Corporate
+CUS0399,Kora Customer 0399,South East,Small business
+CUS0400,Kora Customer 0400,North Central,Corporate
+CUS0401,Kora Customer 0401,North West,Public sector
+CUS0402,Kora Customer 0402,North East,Small business
+CUS0403,Kora Customer 0403,South West,Small business
+CUS0404,Kora Customer 0404,South South,Small business
+CUS0405,Kora Customer 0405,South East,Public sector
+CUS0406,Kora Customer 0406,North Central,Public sector
+CUS0407,Kora Customer 0407,North West,Public sector
+CUS0408,Kora Customer 0408,North East,Public sector
+CUS0409,Kora Customer 0409,South West,Public sector
+CUS0410,Kora Customer 0410,South South,Corporate
+CUS0411,Kora Customer 0411,South East,Small business
+CUS0412,Kora Customer 0412,North Central,Public sector
+CUS0413,Kora Customer 0413,North West,Public sector
+CUS0414,Kora Customer 0414,North East,Corporate
+CUS0415,Kora Customer 0415,South West,Corporate
+CUS0416,Kora Customer 0416,South South,Public sector
+CUS0417,Kora Customer 0417,South East,Corporate
+CUS0418,Kora Customer 0418,North Central,Public sector
+CUS0419,Kora Customer 0419,North West,Corporate
+CUS0420,Kora Customer 0420,North East,Corporate
+CUS0421,Kora Customer 0421,South West,Public sector
+CUS0422,Kora Customer 0422,South South,Corporate
+CUS0423,Kora Customer 0423,South East,Public sector
+CUS0424,Kora Customer 0424,North Central,Public sector
+CUS0425,Kora Customer 0425,North West,Corporate
+CUS0426,Kora Customer 0426,North East,Small business
+CUS0427,Kora Customer 0427,South West,Corporate
+CUS0428,Kora Customer 0428,South South,Corporate
+CUS0429,Kora Customer 0429,South East,Small business
+CUS0430,Kora Customer 0430,North Central,Small business
+CUS0431,Kora Customer 0431,North West,Public sector
+CUS0432,Kora Customer 0432,North East,Small business
+CUS0433,Kora Customer 0433,South West,Public sector
+CUS0434,Kora Customer 0434,South South,Public sector
+CUS0435,Kora Customer 0435,South East,Public sector
+CUS0436,Kora Customer 0436,North Central,Public sector
+CUS0437,Kora Customer 0437,North West,Corporate
+CUS0438,Kora Customer 0438,North East,Public sector
+CUS0439,Kora Customer 0439,South West,Small business
+CUS0440,Kora Customer 0440,South South,Public sector
+CUS0441,Kora Customer 0441,South East,Small business
+CUS0442,Kora Customer 0442,North Central,Corporate
+CUS0443,Kora Customer 0443,North West,Corporate
+CUS0444,Kora Customer 0444,North East,Public sector
+CUS0445,Kora Customer 0445,South West,Corporate
+CUS0446,Kora Customer 0446,South South,Small business
+CUS0447,Kora Customer 0447,South East,Small business
+CUS0448,Kora Customer 0448,North Central,Public sector
+CUS0449,Kora Customer 0449,North West,Corporate
+CUS0450,Kora Customer 0450,North East,Public sector
+CUS0451,Kora Customer 0451,South West,Corporate
+CUS0452,Kora Customer 0452,South South,Public sector
+CUS0453,Kora Customer 0453,South East,Corporate
+CUS0454,Kora Customer 0454,North Central,Small business
+CUS0455,Kora Customer 0455,North West,Small business
+CUS0456,Kora Customer 0456,North East,Public sector
+CUS0457,Kora Customer 0457,South West,Corporate
+CUS0458,Kora Customer 0458,South South,Corporate
+CUS0459,Kora Customer 0459,South East,Small business
+CUS0460,Kora Customer 0460,North Central,Small business
+CUS0461,Kora Customer 0461,North West,Public sector
+CUS0462,Kora Customer 0462,North East,Small business
+CUS0463,Kora Customer 0463,South West,Corporate
+CUS0464,Kora Customer 0464,South South,Corporate
+CUS0465,Kora Customer 0465,South East,Small business
+CUS0466,Kora Customer 0466,North Central,Small business
+CUS0467,Kora Customer 0467,North West,Corporate
+CUS0468,Kora Customer 0468,North East,Public sector
+CUS0469,Kora Customer 0469,South West,Corporate
+CUS0470,Kora Customer 0470,South South,Public sector
+CUS0471,Kora Customer 0471,South East,Corporate
+CUS0472,Kora Customer 0472,North Central,Small business
+CUS0473,Kora Customer 0473,North West,Small business
+CUS0474,Kora Customer 0474,North East,Small business
+CUS0475,Kora Customer 0475,South West,Public sector
+CUS0476,Kora Customer 0476,South South,Small business
+CUS0477,Kora Customer 0477,South East,Public sector
+CUS0478,Kora Customer 0478,North Central,Small business
+CUS0479,Kora Customer 0479,North West,Small business
+CUS0480,Kora Customer 0480,North East,Public sector
+CUS0481,Kora Customer 0481,South West,Small business
+CUS0482,Kora Customer 0482,South South,Public sector
+CUS0483,Kora Customer 0483,South East,Small business
+CUS0484,Kora Customer 0484,North Central,Small business
+CUS0485,Kora Customer 0485,North West,Public sector
+CUS0486,Kora Customer 0486,North East,Small business
+CUS0487,Kora Customer 0487,South West,Small business
+CUS0488,Kora Customer 0488,South South,Small business
+CUS0489,Kora Customer 0489,South East,Small business
+CUS0490,Kora Customer 0490,North Central,Small business
+CUS0491,Kora Customer 0491,North West,Public sector
+CUS0492,Kora Customer 0492,North East,Public sector
+CUS0493,Kora Customer 0493,South West,Public sector
+CUS0494,Kora Customer 0494,South South,Corporate
+CUS0495,Kora Customer 0495,South East,Corporate
+CUS0496,Kora Customer 0496,North Central,Corporate
+CUS0497,Kora Customer 0497,North West,Corporate
+CUS0498,Kora Customer 0498,North East,Small business
+CUS0499,Kora Customer 0499,South West,Public sector
+CUS0500,Kora Customer 0500,South South,Public sector
+CUS0501,Kora Customer 0501,South East,Public sector
+CUS0502,Kora Customer 0502,North Central,Public sector
+CUS0503,Kora Customer 0503,North West,Small business
+CUS0504,Kora Customer 0504,North East,Public sector
+CUS0505,Kora Customer 0505,South West,Public sector
+CUS0506,Kora Customer 0506,South South,Corporate
+CUS0507,Kora Customer 0507,South East,Corporate
+CUS0508,Kora Customer 0508,North Central,Public sector
+CUS0509,Kora Customer 0509,North West,Public sector
+CUS0510,Kora Customer 0510,North East,Small business
+CUS0511,Kora Customer 0511,South West,Public sector
+CUS0512,Kora Customer 0512,South South,Small business
+CUS0513,Kora Customer 0513,South East,Corporate
+CUS0514,Kora Customer 0514,North Central,Corporate
+CUS0515,Kora Customer 0515,North West,Public sector
+CUS0516,Kora Customer 0516,North East,Corporate
+CUS0517,Kora Customer 0517,South West,Public sector
+CUS0518,Kora Customer 0518,South South,Small business
+CUS0519,Kora Customer 0519,South East,Public sector
+CUS0520,Kora Customer 0520,North Central,Small business
+CUS0521,Kora Customer 0521,North West,Corporate
+CUS0522,Kora Customer 0522,North East,Public sector
+CUS0523,Kora Customer 0523,South West,Small business
+CUS0524,Kora Customer 0524,South South,Public sector
+CUS0525,Kora Customer 0525,South East,Corporate
+CUS0526,Kora Customer 0526,North Central,Corporate
+CUS0527,Kora Customer 0527,North West,Corporate
+CUS0528,Kora Customer 0528,North East,Small business
+CUS0529,Kora Customer 0529,South West,Public sector
+CUS0530,Kora Customer 0530,South South,Corporate
+CUS0531,Kora Customer 0531,South East,Corporate
+CUS0532,Kora Customer 0532,North Central,Small business
+CUS0533,Kora Customer 0533,North West,Small business
+CUS0534,Kora Customer 0534,North East,Public sector
+CUS0535,Kora Customer 0535,South West,Small business
+CUS0536,Kora Customer 0536,South South,Public sector
+CUS0537,Kora Customer 0537,South East,Small business
+CUS0538,Kora Customer 0538,North Central,Corporate
+CUS0539,Kora Customer 0539,North West,Corporate
+CUS0540,Kora Customer 0540,North East,Corporate
+CUS0541,Kora Customer 0541,South West,Corporate
+CUS0542,Kora Customer 0542,South South,Corporate
+CUS0543,Kora Customer 0543,South East,Public sector
+CUS0544,Kora Customer 0544,North Central,Small business
+CUS0545,Kora Customer 0545,North West,Public sector
+CUS0546,Kora Customer 0546,North East,Corporate
+CUS0547,Kora Customer 0547,South West,Public sector
+CUS0548,Kora Customer 0548,South South,Public sector
+CUS0549,Kora Customer 0549,South East,Small business
+CUS0550,Kora Customer 0550,North Central,Small business
+CUS0551,Kora Customer 0551,North West,Public sector
+CUS0552,Kora Customer 0552,North East,Corporate
+CUS0553,Kora Customer 0553,South West,Corporate
+CUS0554,Kora Customer 0554,South South,Small business
+CUS0555,Kora Customer 0555,South East,Small business
+CUS0556,Kora Customer 0556,North Central,Corporate
+CUS0557,Kora Customer 0557,North West,Public sector
+CUS0558,Kora Customer 0558,North East,Public sector
+CUS0559,Kora Customer 0559,South West,Corporate
+CUS0560,Kora Customer 0560,South South,Small business
+CUS0561,Kora Customer 0561,South East,Public sector
+CUS0562,Kora Customer 0562,North Central,Small business
+CUS0563,Kora Customer 0563,North West,Corporate
+CUS0564,Kora Customer 0564,North East,Corporate
+CUS0565,Kora Customer 0565,South West,Small business
+CUS0566,Kora Customer 0566,South South,Small business
+CUS0567,Kora Customer 0567,South East,Corporate
+CUS0568,Kora Customer 0568,North Central,Small business
+CUS0569,Kora Customer 0569,North West,Public sector
+CUS0570,Kora Customer 0570,North East,Small business
+CUS0571,Kora Customer 0571,South West,Small business
+CUS0572,Kora Customer 0572,South South,Small business
+CUS0573,Kora Customer 0573,South East,Public sector
+CUS0574,Kora Customer 0574,North Central,Small business
+CUS0575,Kora Customer 0575,North West,Small business
+CUS0576,Kora Customer 0576,North East,Small business
+CUS0577,Kora Customer 0577,South West,Public sector
+CUS0578,Kora Customer 0578,South South,Small business
+CUS0579,Kora Customer 0579,South East,Small business
+CUS0580,Kora Customer 0580,North Central,Small business
+CUS0581,Kora Customer 0581,North West,Public sector
+CUS0582,Kora Customer 0582,North East,Public sector
+CUS0583,Kora Customer 0583,South West,Public sector
+CUS0584,Kora Customer 0584,South South,Small business
+CUS0585,Kora Customer 0585,South East,Small business
+CUS0586,Kora Customer 0586,North Central,Public sector
+CUS0587,Kora Customer 0587,North West,Small business
+CUS0588,Kora Customer 0588,North East,Small business
+CUS0589,Kora Customer 0589,South West,Public sector
+CUS0590,Kora Customer 0590,South South,Public sector
+CUS0591,Kora Customer 0591,South East,Corporate
+CUS0592,Kora Customer 0592,North Central,Public sector
+CUS0593,Kora Customer 0593,North West,Public sector
+CUS0594,Kora Customer 0594,North East,Public sector
+CUS0595,Kora Customer 0595,South West,Public sector
+CUS0596,Kora Customer 0596,South South,Public sector
+CUS0597,Kora Customer 0597,South East,Small business
+CUS0598,Kora Customer 0598,North Central,Public sector
+CUS0599,Kora Customer 0599,North West,Small business
+CUS0600,Kora Customer 0600,North East,Corporate
+CUS0601,Kora Customer 0601,South West,Corporate
+CUS0602,Kora Customer 0602,South South,Small business
+CUS0603,Kora Customer 0603,South East,Corporate
+CUS0604,Kora Customer 0604,North Central,Small business
+CUS0605,Kora Customer 0605,North West,Corporate
+CUS0606,Kora Customer 0606,North East,Corporate
+CUS0607,Kora Customer 0607,South West,Small business
+CUS0608,Kora Customer 0608,South South,Public sector
+CUS0609,Kora Customer 0609,South East,Corporate
+CUS0610,Kora Customer 0610,North Central,Corporate
+CUS0611,Kora Customer 0611,North West,Public sector
+CUS0612,Kora Customer 0612,North East,Corporate
+CUS0613,Kora Customer 0613,South West,Corporate
+CUS0614,Kora Customer 0614,South South,Corporate
+CUS0615,Kora Customer 0615,South East,Small business
+CUS0616,Kora Customer 0616,North Central,Small business
+CUS0617,Kora Customer 0617,North West,Corporate
+CUS0618,Kora Customer 0618,North East,Corporate
+CUS0619,Kora Customer 0619,South West,Small business
+CUS0620,Kora Customer 0620,South South,Small business
+CUS0621,Kora Customer 0621,South East,Corporate
+CUS0622,Kora Customer 0622,North Central,Small business
+CUS0623,Kora Customer 0623,North West,Small business
+CUS0624,Kora Customer 0624,North East,Corporate
+CUS0625,Kora Customer 0625,South West,Small business
+CUS0626,Kora Customer 0626,South South,Public sector
+CUS0627,Kora Customer 0627,South East,Corporate
+CUS0628,Kora Customer 0628,North Central,Corporate
+CUS0629,Kora Customer 0629,North West,Public sector
+CUS0630,Kora Customer 0630,North East,Small business
+CUS0631,Kora Customer 0631,South West,Corporate
+CUS0632,Kora Customer 0632,South South,Corporate
+CUS0633,Kora Customer 0633,South East,Public sector
+CUS0634,Kora Customer 0634,North Central,Corporate
+CUS0635,Kora Customer 0635,North West,Small business
+CUS0636,Kora Customer 0636,North East,Small business
+CUS0637,Kora Customer 0637,South West,Small business
+CUS0638,Kora Customer 0638,South South,Public sector
+CUS0639,Kora Customer 0639,South East,Small business
+CUS0640,Kora Customer 0640,North Central,Small business
+CUS0641,Kora Customer 0641,North West,Public sector
+CUS0642,Kora Customer 0642,North East,Small business
+CUS0643,Kora Customer 0643,South West,Public sector
+CUS0644,Kora Customer 0644,South South,Small business
+CUS0645,Kora Customer 0645,South East,Corporate
+CUS0646,Kora Customer 0646,North Central,Public sector
+CUS0647,Kora Customer 0647,North West,Public sector
+CUS0648,Kora Customer 0648,North East,Corporate
+CUS0649,Kora Customer 0649,South West,Public sector
+CUS0650,Kora Customer 0650,South South,Small business
+CUS0651,Kora Customer 0651,South East,Small business
+CUS0652,Kora Customer 0652,North Central,Small business
+CUS0653,Kora Customer 0653,North West,Public sector
+CUS0654,Kora Customer 0654,North East,Corporate
+CUS0655,Kora Customer 0655,South West,Small business
+CUS0656,Kora Customer 0656,South South,Corporate
+CUS0657,Kora Customer 0657,South East,Corporate
+CUS0658,Kora Customer 0658,North Central,Corporate
+CUS0659,Kora Customer 0659,North West,Public sector
+CUS0660,Kora Customer 0660,North East,Small business
+CUS0661,Kora Customer 0661,South West,Corporate
+CUS0662,Kora Customer 0662,South South,Public sector
+CUS0663,Kora Customer 0663,South East,Public sector
+CUS0664,Kora Customer 0664,North Central,Corporate
+CUS0665,Kora Customer 0665,North West,Public sector
+CUS0666,Kora Customer 0666,North East,Small business
+CUS0667,Kora Customer 0667,South West,Small business
+CUS0668,Kora Customer 0668,South South,Public sector
+CUS0669,Kora Customer 0669,South East,Corporate
+CUS0670,Kora Customer 0670,North Central,Corporate
+CUS0671,Kora Customer 0671,North West,Public sector
+CUS0672,Kora Customer 0672,North East,Small business
+CUS0673,Kora Customer 0673,South West,Corporate
+CUS0674,Kora Customer 0674,South South,Public sector
+CUS0675,Kora Customer 0675,South East,Corporate
+CUS0676,Kora Customer 0676,North Central,Corporate
+CUS0677,Kora Customer 0677,North West,Corporate
+CUS0678,Kora Customer 0678,North East,Corporate
+CUS0679,Kora Customer 0679,South West,Corporate
+CUS0680,Kora Customer 0680,South South,Corporate
+CUS0681,Kora Customer 0681,South East,Small business
+CUS0682,Kora Customer 0682,North Central,Public sector
+CUS0683,Kora Customer 0683,North West,Public sector
+CUS0684,Kora Customer 0684,North East,Corporate
+CUS0685,Kora Customer 0685,South West,Small business
+CUS0686,Kora Customer 0686,South South,Corporate
+CUS0687,Kora Customer 0687,South East,Corporate
+CUS0688,Kora Customer 0688,North Central,Small business
+CUS0689,Kora Customer 0689,North West,Corporate
+CUS0690,Kora Customer 0690,North East,Small business
+CUS0691,Kora Customer 0691,South West,Small business
+CUS0692,Kora Customer 0692,South South,Corporate
+CUS0693,Kora Customer 0693,South East,Corporate
+CUS0694,Kora Customer 0694,North Central,Small business
+CUS0695,Kora Customer 0695,North West,Corporate
+CUS0696,Kora Customer 0696,North East,Small business
+CUS0697,Kora Customer 0697,South West,Corporate
+CUS0698,Kora Customer 0698,South South,Small business
+CUS0699,Kora Customer 0699,South East,Corporate
+CUS0700,Kora Customer 0700,North Central,Small business
+CUS0701,Kora Customer 0701,North West,Public sector
+CUS0702,Kora Customer 0702,North East,Corporate
+CUS0703,Kora Customer 0703,South West,Public sector
+CUS0704,Kora Customer 0704,South South,Small business
+CUS0705,Kora Customer 0705,South East,Small business
+CUS0706,Kora Customer 0706,North Central,Small business
+CUS0707,Kora Customer 0707,North West,Small business
+CUS0708,Kora Customer 0708,North East,Public sector
+CUS0709,Kora Customer 0709,South West,Corporate
+CUS0710,Kora Customer 0710,South South,Small business
+CUS0711,Kora Customer 0711,South East,Corporate
+CUS0712,Kora Customer 0712,North Central,Public sector
+CUS0713,Kora Customer 0713,North West,Small business
+CUS0714,Kora Customer 0714,North East,Small business
+CUS0715,Kora Customer 0715,South West,Public sector
+CUS0716,Kora Customer 0716,South South,Corporate
+CUS0717,Kora Customer 0717,South East,Public sector
+CUS0718,Kora Customer 0718,North Central,Small business
+CUS0719,Kora Customer 0719,North West,Corporate
+CUS0720,Kora Customer 0720,North East,Corporate
+CUS0721,Kora Customer 0721,South West,Corporate
+CUS0722,Kora Customer 0722,South South,Small business
+CUS0723,Kora Customer 0723,South East,Small business
+CUS0724,Kora Customer 0724,North Central,Corporate
+CUS0725,Kora Customer 0725,North West,Corporate
+CUS0726,Kora Customer 0726,North East,Public sector
+CUS0727,Kora Customer 0727,South West,Corporate
+CUS0728,Kora Customer 0728,South South,Small business
+CUS0729,Kora Customer 0729,South East,Corporate
+CUS0730,Kora Customer 0730,North Central,Public sector
+CUS0731,Kora Customer 0731,North West,Corporate
+CUS0732,Kora Customer 0732,North East,Public sector
+CUS0733,Kora Customer 0733,South West,Public sector
+CUS0734,Kora Customer 0734,South South,Public sector
+CUS0735,Kora Customer 0735,South East,Public sector
+CUS0736,Kora Customer 0736,North Central,Public sector
+CUS0737,Kora Customer 0737,North West,Public sector
+CUS0738,Kora Customer 0738,North East,Small business
+CUS0739,Kora Customer 0739,South West,Small business
+CUS0740,Kora Customer 0740,South South,Public sector
+CUS0741,Kora Customer 0741,South East,Small business
+CUS0742,Kora Customer 0742,North Central,Public sector
+CUS0743,Kora Customer 0743,North West,Small business
+CUS0744,Kora Customer 0744,North East,Small business
+CUS0745,Kora Customer 0745,South West,Corporate
+CUS0746,Kora Customer 0746,South South,Corporate
+CUS0747,Kora Customer 0747,South East,Public sector
+CUS0748,Kora Customer 0748,North Central,Corporate
+CUS0749,Kora Customer 0749,North West,Corporate
+CUS0750,Kora Customer 0750,North East,Corporate
+CUS0751,Kora Customer 0751,South West,Small business
+CUS0752,Kora Customer 0752,South South,Small business
+CUS0753,Kora Customer 0753,South East,Public sector
+CUS0754,Kora Customer 0754,North Central,Corporate
+CUS0755,Kora Customer 0755,North West,Public sector
+CUS0756,Kora Customer 0756,North East,Corporate
+CUS0757,Kora Customer 0757,South West,Corporate
+CUS0758,Kora Customer 0758,South South,Small business
+CUS0759,Kora Customer 0759,South East,Public sector
+CUS0760,Kora Customer 0760,North Central,Small business
+CUS0761,Kora Customer 0761,North West,Corporate
+CUS0762,Kora Customer 0762,North East,Public sector
+CUS0763,Kora Customer 0763,South West,Corporate
+CUS0764,Kora Customer 0764,South South,Public sector
+CUS0765,Kora Customer 0765,South East,Small business
+CUS0766,Kora Customer 0766,North Central,Corporate
+CUS0767,Kora Customer 0767,North West,Public sector
+CUS0768,Kora Customer 0768,North East,Corporate
+CUS0769,Kora Customer 0769,South West,Corporate
+CUS0770,Kora Customer 0770,South South,Public sector
+CUS0771,Kora Customer 0771,South East,Corporate
+CUS0772,Kora Customer 0772,North Central,Small business
+CUS0773,Kora Customer 0773,North West,Small business
+CUS0774,Kora Customer 0774,North East,Small business
+CUS0775,Kora Customer 0775,South West,Corporate
+CUS0776,Kora Customer 0776,South South,Corporate
+CUS0777,Kora Customer 0777,South East,Public sector
+CUS0778,Kora Customer 0778,North Central,Corporate
+CUS0779,Kora Customer 0779,North West,Public sector
+CUS0780,Kora Customer 0780,North East,Corporate
+CUS0781,Kora Customer 0781,South West,Corporate
+CUS0782,Kora Customer 0782,South South,Public sector
+CUS0783,Kora Customer 0783,South East,Corporate
+CUS0784,Kora Customer 0784,North Central,Public sector
+CUS0785,Kora Customer 0785,North West,Small business
+CUS0786,Kora Customer 0786,North East,Corporate
+CUS0787,Kora Customer 0787,South West,Corporate
+CUS0788,Kora Customer 0788,South South,Public sector
+CUS0789,Kora Customer 0789,South East,Small business
+CUS0790,Kora Customer 0790,North Central,Corporate
+CUS0791,Kora Customer 0791,North West,Corporate
+CUS0792,Kora Customer 0792,North East,Public sector
+CUS0793,Kora Customer 0793,South West,Small business
+CUS0794,Kora Customer 0794,South South,Public sector
+CUS0795,Kora Customer 0795,South East,Small business
+CUS0796,Kora Customer 0796,North Central,Small business
+CUS0797,Kora Customer 0797,North West,Small business
+CUS0798,Kora Customer 0798,North East,Public sector
+CUS0799,Kora Customer 0799,South West,Small business
+CUS0800,Kora Customer 0800,South South,Public sector

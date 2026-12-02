@@ -1,0 +1,4 @@
+﻿payment_term_id,term_days,description
+NET0,0,Due on invoice date
+NET30,30,30 calendar days after invoice
+NET60,60,60 calendar days after invoice

@@ -11,6 +11,14 @@ Analyze Financial, People and Operations data across four years (2022–2025). C
 
 [Download Kora Levels 2–4 Learner Pack (ZIP)](Kora-Levels-2-4-Learner-Pack.zip?raw=true). Save the file, then use **Extract All** on Windows or double-click it on macOS. The ZIP contains the data CSVs, SQL Server, PostgreSQL and MySQL loaders, four PDF guides and two reference PDFs. Each database folder contains its own numbered scripts and validation file.
 
+
+## Browse individual files on GitHub
+
+- CSV data: [KoraOperations](Data/KoraOperations) · [KoraPeople](Data/KoraPeople)
+- Database setup scripts: [SQL Server](Database/SQL_Server) · [PostgreSQL](Database/PostgreSQL) · [MySQL](Database/MySQL)
+
+These are the same files included in the learner ZIP. Download and extract the complete ZIP if you need all files together, especially for loaders that reference the `Data/` folder.
+
 ## Reuse and credit
 
 You may analyze, modify and publish your SQL, dashboards and findings using this free training dataset with credit to CadencePlus Solutions™. Keep the fictional and synthetic labels. Do not present its values as real customer, employee or market data. Third-party software has its own licences.
